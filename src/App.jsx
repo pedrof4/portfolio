@@ -34,10 +34,10 @@ function LinkedinIcon({ className = 'h-4 w-4' }) {
 const PROJECTS = [
   {
     title: 'OmniCost',
-    badge: 'Em evolução: Auth + API',
+    badge: 'Full-Stack + Testes',
     description:
-      'Aplicação web de controle de gastos pessoais com operações completas de CRUD, categorização de despesas, cálculo automático em Real (BRL) e persistência local.',
-    stack: ['JavaScript ES6+', 'HTML5', 'CSS3', 'LocalStorage'],
+      'Aplicação full-stack de controle de gastos multi-usuário com autenticação JWT, API RESTful em Node.js/Express, persistência em SQLite e suíte de testes automatizados com Jest e Supertest.',
+    stack: ['Node.js', 'Express', 'SQLite', 'JWT', 'Jest', 'Supertest'],
     repoUrl: 'https://github.com/pedrof4/omnicost',
   },
   {
